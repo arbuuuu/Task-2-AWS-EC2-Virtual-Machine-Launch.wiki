@@ -8,7 +8,7 @@ Open the AWS Management Console → Search for EC2 → Click Launch Instance.
 
 **Instance Type:** t2.micro (Free Tier eligible)
 
-**Key Pair: **Create and download a new .pem key file for SSH access
+**Key Pair:** Create and download a new .pem key file for SSH access
 
 ****Configure Network (Firewall)****
 
